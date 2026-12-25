@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timevault"
+version = "1.0.0"
+description = "Self-destructing local secret drops: store once, read N times or until expiry, then gone."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "TimeVault contributors" }]
+keywords = ["secrets", "vault", "ttl", "security", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+timevault = "timevault.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
